@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --utsav-bg: #FAF6F0;
+    --utsav-card: #FFFFFF;
+    --utsav-border: #EFE6D8;
+    --utsav-gold: #C67C2B;
+    --utsav-gold-dark: #A6631C;
+    --utsav-green: #16A34A;
+    --utsav-whatsapp: #25D366;
+    --utsav-ink: #1F1A17;
+    --utsav-muted: #6B5E55;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--utsav-bg);
+    color: var(--utsav-ink);
+    margin: 0;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom amber range slider matching Utsav mockup */
+input[type='range'].utsav-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].utsav-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #C67C2B;
+  border: 3px solid #FFF7EB;
+  box-shadow: 0 2px 8px rgba(198, 124, 43, 0.45);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].utsav-slider::-webkit-slider-thumb:active {
+  transform: scale(1.12);
+}
+
+input[type='range'].utsav-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #C67C2B;
+  border: 3px solid #FFF7EB;
+  box-shadow: 0 2px 8px rgba(198, 124, 43, 0.45);
+  cursor: pointer;
+}
+
+@layer base {
+  :root {
+    --utsav-bg: #FAF6F0;
+    --utsav-card: #FFFFFF;
+    --utsav-border: #EFE6D8;
+    --utsav-gold: #C67C2B;
+    --utsav-gold-dark: #A6631C;
+    --utsav-green: #16A34A;
+    --utsav-whatsapp: #25D366;
+    --utsav-ink: #1F1A17;
+    --utsav-muted: #6B5E55;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--utsav-bg);
+    color: var(--utsav-ink);
+    margin: 0;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom amber range slider matching Utsav mockup */
+input[type='range'].utsav-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].utsav-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #C67C2B;
+  border: 3px solid #FFF7EB;
+  box-shadow: 0 2px 8px rgba(198, 124, 43, 0.45);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].utsav-slider::-webkit-slider-thumb:active {
+  transform: scale(1.12);
+}
+
+input[type='range'].utsav-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #C67C2B;
+  border: 3px solid #FFF7EB;
+  box-shadow: 0 2px 8px rgba(198, 124, 43, 0.45);
+  cursor: pointer;
+}
